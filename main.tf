@@ -6,8 +6,6 @@ locals {
   prefix = random_pet.prefix.id
 }
 
-
-
 module "log_export" {
   source                 = "terraform-google-modules/log-export/google"
   version                = "~> 10.0"

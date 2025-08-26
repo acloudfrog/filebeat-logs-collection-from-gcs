@@ -2,13 +2,13 @@ locals {
     project_id = "perfect-crawler-464423-g1"
 }
 
-
 module "logs" {
     source = "../"
     project_id = local.project_id
     filter = <<-EOT
         severity > "INFO"
     EOT
+    // for test environments
     force_destroy_bucket = true
 }
 
